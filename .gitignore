@@ -1,0 +1,4 @@
+/target/
+**/*.rs.bk
+zenit_config.txt
+discord_app_id.txt
